@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # 🟢 Service A: Core API (Node.js)
+  core-api:
+    build: ./services/core-api
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/real_estate_platform
+      - PORT=5000
+    depends_on:
+      - mongo
+    networks:
+      - app-network
+
+  # 🔵 Service B: ML Engine (Python)
+  ml-engine:
+    build: ./services/ml-engine
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+    networks:
+      - app-network
+
+  # 🗄️ Database: MongoDB
+  mongo:
+    image: mongo:6.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  mongo-data:

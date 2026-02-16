@@ -1,0 +1,24 @@
+{
+  "name": "core-api",
+  "version": "1.0.0",
+  "description": "Agent Mira Hackathon Case Study: Real Estate Chatbot\r 🚀 Build a full-stack chatbot that helps users find homes based on their preferences.\r The chatbot will fetch and merge data from multiple JSON sources, filter properties based on user input, and display relevant results.\r 📌 Case Study Requirements\r 💡 Goal\r Develop a real estate chatbot using JavaScript, React.js, and Node.js that:\r ✅ Accepts user input (budget, location, number of bedrooms, etc.).\r ✅ Retrieves and merges data from three separate JSON files.\r ✅ Filters and displays relevant properties in a user-friendly interface.\r ✅ Stores user preferences (saved properties) in MongoDB.\r ✅ Deploys the solution on a cloud platform or GitHub Pages.\r ________________________________________\r 📂 Data Structure\r The candidate will work with three separate JSON files, simulating real-world multiple data sources.\r 1️⃣ Property Basics (property_basics.json)\r •\tContains ID, title, price, and location.\r 2️⃣ Property Characteristics (property_characteristics.json)\r •\tContains bedrooms, bathrooms, size, and amenities.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
